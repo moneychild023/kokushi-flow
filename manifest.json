@@ -1,0 +1,22 @@
+{
+  "name": "国試Flow",
+  "short_name": "国試Flow",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f4ea8",
+  "description": "医師国家試験レベルの選択式・入力式・診断学式トレーニング",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
