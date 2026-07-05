@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kokushi-flow-v35-mobile';
+const CACHE_NAME = 'kokushi-flow-v35-fixed';
 const ASSETS = [
   './',
   './index.html',
